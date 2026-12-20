@@ -1,36 +1,132 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# EduBridge AI – Personalized Learning and Career Guidance Platform
 
-## Getting Started
+EduBridge AI is a personalized learning and career guidance platform designed to help students identify skill gaps, create structured learning roadmaps, track learning progress, and prepare for career opportunities.
 
-First, run the development server:
+The platform brings learning guidance, career preparation, and resume-building tools together in one place.
+
+**Project Status:** 🚧 Under Development
+
+## Features
+
+### 1. Student Authentication
+- User registration and login.
+- Secure authentication using Supabase.
+- Personalized student profiles.
+
+### 2. Skill Gap Analysis
+- Identify skill gaps based on existing skills and career goals.
+- Provide personalized learning recommendations.
+- Suggest useful learning resources.
+
+### 3. Personalized Learning Roadmap
+- Structured learning roadmaps.
+- Organized learning topics.
+- Topic completion tracking.
+- Weekly learning progress.
+
+### 4. Learning Progress Tracking
+- Track completed learning topics.
+- Save learning progress.
+- Monitor progress through the dashboard.
+
+### 5. Resume Builder
+- Create and manage resumes.
+- Add education, technical skills, projects, certifications, and achievements.
+- Preview and export resumes.
+
+### 6. ATS Resume Analyzer
+- Resume completeness scoring.
+- Resume section checklist.
+- Job description keyword matching.
+- Matched and missing keyword identification.
+- Resume improvement suggestions.
+
+## Technology Stack
+
+- **Frontend:** Next.js, React, TypeScript
+- **Styling:** Tailwind CSS
+- **Backend and Authentication:** Supabase
+- **Icons:** Lucide React
+
+## Project Structure
+
+```text
+edubridge-ai/
+├── app/
+│   ├── auth/
+│   ├── dashboard/
+│   │   ├── profile/
+│   │   ├── resume-builder/
+│   │   ├── roadmap/
+│   │   └── skill-gap/
+│   ├── globals.css
+│   ├── layout.tsx
+│   └── page.tsx
+├── lib/
+│   └── supabase/
+├── public/
+├── .gitignore
+├── package.json
+└── README.md
+```
+
+## Installation and Setup
+
+### Prerequisites
+- Node.js
+- npm
+- Git
+- Supabase account
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/lakshmisatyasris-lab/edubridge-ai.git
+```
+
+### 2. Navigate to the project
+
+```bash
+cd edubridge-ai
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Configure environment variables
+
+Create a `.env.local` file in the root directory.
+
+Add your Supabase project URL and publishable key using the environment variable names expected by the Supabase client configuration.
+
+**Important:** Never upload environment files or secret credentials to GitHub.
+
+### 5. Start the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000 in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Future Enhancements
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Enhanced AI-powered career recommendations.
+- More personalized learning resources.
+- Advanced resume analysis.
+- Improved learning analytics.
+- Additional career preparation features.
 
-## Learn More
+## Project Details
 
-To learn more about Next.js, take a look at the following resources:
+- **Project:** EduBridge AI
+- **Category:** Full-Stack Web Development / EdTech
+- **Developer:** Satya S
+- **GitHub:** [EduBridge AI Repository](https://github.com/lakshmisatyasris-lab/edubridge-ai)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+*EduBridge AI is an ongoing project focused on helping students make informed learning and career decisions through technology.*
