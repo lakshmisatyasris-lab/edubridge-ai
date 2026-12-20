@@ -1,132 +1,101 @@
-# EduBridge AI – Personalized Learning and Career Guidance Platform
+# EduBridge AI – Personalized Learning & Career Guidance Platform
 
-EduBridge AI is a personalized learning and career guidance platform designed to help students identify skill gaps, create structured learning roadmaps, track learning progress, and prepare for career opportunities.
+EduBridge AI is an AI-powered learning and career guidance platform designed to help students identify skill gaps, follow personalized learning paths, track their progress, and prepare for technical interviews.
 
-The platform brings learning guidance, career preparation, and resume-building tools together in one place.
+## 🌐 Live Demo
 
-**Project Status:** 🚧 Under Development
+[Visit EduBridge AI](https://edubridge-ai-livid.vercel.app/)
 
-## Features
+## ✨ Features
 
-### 1. Student Authentication
-- User registration and login.
-- Secure authentication using Supabase.
-- Personalized student profiles.
+- **Student Authentication:** Secure signup and login.
+- **Student Profile:** Create and manage your career profile.
+- **Skill Gap Analysis:** Identify the skills required for your target career.
+- **Course Recommendations:** Discover learning resources based on missing skills.
+- **Learning Progress Tracking:** Mark courses as completed and monitor progress.
+- **Personalized Roadmap:** Follow a structured career preparation path.
+- **AI Mock Interviews:** Practice technical interviews with AI-generated feedback.
+- **Multiple Difficulty Levels:** Beginner, Intermediate, and Advanced.
+- **Interview History:** Review previous interviews, scores, and feedback.
+- **Dashboard Analytics:** Track learning and interview progress.
+- **Resume Builder:** Build and manage your resume.
 
-### 2. Skill Gap Analysis
-- Identify skill gaps based on existing skills and career goals.
-- Provide personalized learning recommendations.
-- Suggest useful learning resources.
+## 🛠️ Tech Stack
 
-### 3. Personalized Learning Roadmap
-- Structured learning roadmaps.
-- Organized learning topics.
-- Topic completion tracking.
-- Weekly learning progress.
+| Technology | Purpose |
+|---|---|
+| Next.js | Full-stack web framework |
+| React | User interface |
+| TypeScript | Type-safe development |
+| Tailwind CSS | Styling |
+| Supabase | Authentication and database |
+| Google Gemini API | AI-powered interview evaluation |
+| Lucide React | Icons |
+| Vercel | Deployment |
 
-### 4. Learning Progress Tracking
-- Track completed learning topics.
-- Save learning progress.
-- Monitor progress through the dashboard.
-
-### 5. Resume Builder
-- Create and manage resumes.
-- Add education, technical skills, projects, certifications, and achievements.
-- Preview and export resumes.
-
-### 6. ATS Resume Analyzer
-- Resume completeness scoring.
-- Resume section checklist.
-- Job description keyword matching.
-- Matched and missing keyword identification.
-- Resume improvement suggestions.
-
-## Technology Stack
-
-- **Frontend:** Next.js, React, TypeScript
-- **Styling:** Tailwind CSS
-- **Backend and Authentication:** Supabase
-- **Icons:** Lucide React
-
-## Project Structure
-
-```text
-edubridge-ai/
-├── app/
-│   ├── auth/
-│   ├── dashboard/
-│   │   ├── profile/
-│   │   ├── resume-builder/
-│   │   ├── roadmap/
-│   │   └── skill-gap/
-│   ├── globals.css
-│   ├── layout.tsx
-│   └── page.tsx
-├── lib/
-│   └── supabase/
-├── public/
-├── .gitignore
-├── package.json
-└── README.md
-```
-
-## Installation and Setup
+## 🚀 Getting Started
 
 ### Prerequisites
+
 - Node.js
 - npm
-- Git
 - Supabase account
+- Google Gemini API key
 
-### 1. Clone the repository
+### Installation
+
+1. Clone the repository:
 
 ```bash
 git clone https://github.com/lakshmisatyasris-lab/edubridge-ai.git
 ```
 
-### 2. Navigate to the project
+2. Navigate to the project:
 
 ```bash
 cd edubridge-ai
 ```
 
-### 3. Install dependencies
+3. Install dependencies:
 
 ```bash
 npm install
 ```
 
-### 4. Configure environment variables
+4. Create a `.env.local` file in the project root and add your own credentials:
 
-Create a `.env.local` file in the root directory.
+```env
+NEXT_PUBLIC_SUPABASE_URL=your_supabase_project_url
+NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=your_supabase_publishable_key
+GEMINI_API_KEY=your_gemini_api_key
+```
 
-Add your Supabase project URL and publishable key using the environment variable names expected by the Supabase client configuration.
-
-**Important:** Never upload environment files or secret credentials to GitHub.
-
-### 5. Start the development server
+5. Start the development server:
 
 ```bash
 npm run dev
 ```
 
-Open http://localhost:3000 in your browser.
+6. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-## Future Enhancements
+## 📸 Screenshots
 
-- Enhanced AI-powered career recommendations.
-- More personalized learning resources.
-- Advanced resume analysis.
-- Improved learning analytics.
-- Additional career preparation features.
+Screenshots of the application will be added here.
 
-## Project Details
+## 🔐 Environment Variables
 
-- **Project:** EduBridge AI
-- **Category:** Full-Stack Web Development / EdTech
-- **Developer:** Satya S
-- **GitHub:** [EduBridge AI Repository](https://github.com/lakshmisatyasris-lab/edubridge-ai)
+Keep your API keys and credentials private. Never upload `.env.local` to GitHub.
+
+## 📌 Project Status
+
+EduBridge AI is deployed on Vercel, and its major features have been tested on the live website.
+
+## 👩‍💻 Author
+
+**Student Developer**
+
+GitHub: [lakshmisatyasris-lab](https://github.com/lakshmisatyasris-lab)
 
 ---
 
-*EduBridge AI is an ongoing project focused on helping students make informed learning and career decisions through technology.*
+*EduBridge AI – Learn Smarter. Build Skills. Achieve Your Career Goals.*
