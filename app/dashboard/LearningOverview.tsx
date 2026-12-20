@@ -197,23 +197,23 @@ export default function LearningOverview() {
       color: "bg-violet-100 text-violet-700",
     },
     {
-      title: "Courses Completed",
-      value: completedCount,
-      description: "Recommended courses completed",
-      icon: BookCheck,
-      color: "bg-emerald-100 text-emerald-700",
-    },
-    {
-      title: "Courses Remaining",
-      value: remainingCount,
-      description: "Recommended courses to complete",
-      icon: BookOpen,
-      color: "bg-orange-100 text-orange-700",
-    },
+  title: "Skills Completed",
+  value: completedCount,
+  description: "Recommended skills completed",
+  icon: BookCheck,
+  color: "bg-emerald-100 text-emerald-700",
+},
+{
+  title: "Skills Remaining",
+  value: remainingCount,
+  description: "Recommended skills to complete",
+  icon: BookOpen,
+  color: "bg-orange-100 text-orange-700",
+},
     {
       title: "Learning Progress",
       value: `${progress}%`,
-      description: "Completion of recommended courses",
+      description: "Completion of recommended skills",
       icon: TrendingUp,
       color: "bg-blue-100 text-blue-700",
     },
@@ -262,7 +262,7 @@ export default function LearningOverview() {
       <div className="rounded-2xl border border-slate-200 bg-white p-6">
         <div className="mb-3 flex items-center justify-between">
           <h3 className="font-bold text-slate-900">
-            Recommended Course Completion
+            Recommended Skill Completion
           </h3>
           <span className="font-bold text-violet-700">{progress}%</span>
         </div>

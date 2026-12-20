@@ -51,20 +51,20 @@ const navigation = [
     href: "/dashboard/roadmap",
   },
   {
-    label: "AI Resume Builder",
-    icon: FileText,
-    href: null,
-  },
-  {
-    label: "Mock Interview",
-    icon: MessageSquare,
-    href: null,
-  },
-  {
-    label: "Jobs & Internships",
-    icon: BriefcaseBusiness,
-    href: null,
-  },
+  label: "AI Resume Builder",
+  icon: FileText,
+  href: "/dashboard/resume-builder",
+},
+ {
+  label: "Mock Interview",
+  icon: MessageSquare,
+  href: "/dashboard/mock-interview",
+},
+ {
+  label: "Jobs & Internships",
+  icon: BriefcaseBusiness,
+  href: "/dashboard/jobs",
+},
 ];
 
 // CAREER TOOLKIT
@@ -87,15 +87,15 @@ const features = [
     href: "/dashboard/roadmap",
     available: true,
   },
-  {
-    title: "AI Resume Builder",
-    description:
-      "Create a professional, ATS-friendly resume.",
-    icon: FileText,
-    color: "bg-emerald-100 text-emerald-700",
-    href: null,
-    available: false,
-  },
+ {
+  title: "AI Resume Builder",
+  description:
+    "Create a professional, ATS-friendly resume.",
+  icon: FileText,
+  color: "bg-emerald-100 text-emerald-700",
+  href: "/dashboard/resume-builder",
+  available: true,
+},
   {
     title: "AI Mock Interview",
     description:

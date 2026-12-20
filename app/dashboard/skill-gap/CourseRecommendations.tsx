@@ -22,7 +22,16 @@ type Course = {
   description: string;
 };
 
+
 const courseCatalog: Course[] = [
+  {
+    skill: "java",
+    title: "Java Tutorial",
+    provider: "W3Schools",
+    level: "Beginner",
+    url: "https://www.w3schools.com/java/",
+    description: "Learn Java syntax, OOP, classes and programming fundamentals.",
+  },
   {
     skill: "python",
     title: "Python Tutorial",
@@ -34,18 +43,18 @@ const courseCatalog: Course[] = [
   {
     skill: "data structures and algorithms",
     title: "DSA Tutorial",
-    provider: "W3Schools",
+    provider: "GeeksforGeeks",
     level: "Beginner",
-    url: "https://www.w3schools.com/dsa/",
-    description: "Learn data structures and algorithm fundamentals.",
+    url: "https://www.geeksforgeeks.org/data-structures/",
+    description: "Study arrays, linked lists, trees, sorting and algorithms.",
   },
   {
     skill: "object-oriented programming",
-    title: "Java Tutorial",
+    title: "Java OOP Tutorial",
     provider: "W3Schools",
     level: "Beginner",
-    url: "https://www.w3schools.com/java/",
-    description: "Study classes, objects, inheritance and polymorphism.",
+    url: "https://www.w3schools.com/java/java_oop.asp",
+    description: "Understand classes, objects, inheritance and polymorphism.",
   },
   {
     skill: "sql",
@@ -53,15 +62,31 @@ const courseCatalog: Course[] = [
     provider: "W3Schools",
     level: "Beginner",
     url: "https://www.w3schools.com/sql/",
-    description: "Learn database queries, filtering and joins.",
+    description: "Learn queries, filtering, joins and database operations.",
   },
   {
     skill: "dbms",
-    title: "MySQL Tutorial",
-    provider: "W3Schools",
+    title: "Database Management Tutorial",
+    provider: "GeeksforGeeks",
     level: "Beginner",
-    url: "https://www.w3schools.com/mysql/",
-    description: "Explore relational database concepts using MySQL.",
+    url: "https://www.geeksforgeeks.org/dbms/",
+    description: "Explore relational databases, normalization and transactions.",
+  },
+  {
+    skill: "operating systems",
+    title: "Operating Systems",
+    provider: "GeeksforGeeks",
+    level: "Beginner",
+    url: "https://www.geeksforgeeks.org/operating-systems/",
+    description: "Study processes, memory management and scheduling.",
+  },
+  {
+    skill: "computer networks",
+    title: "Computer Networks",
+    provider: "GeeksforGeeks",
+    level: "Beginner",
+    url: "https://www.geeksforgeeks.org/computer-network-tutorials/",
+    description: "Understand networking concepts and communication protocols.",
   },
   {
     skill: "git and github",
@@ -69,23 +94,7 @@ const courseCatalog: Course[] = [
     provider: "W3Schools",
     level: "Beginner",
     url: "https://www.w3schools.com/git/",
-    description: "Learn version control and code management.",
-  },
-  {
-    skill: "operating systems",
-    title: "Operating Systems Fundamentals",
-    provider: "GeeksforGeeks",
-    level: "Beginner",
-    url: "https://www.geeksforgeeks.org/operating-systems/",
-    description: "Explore processes, memory management and scheduling.",
-  },
-  {
-    skill: "computer networks",
-    title: "Computer Networks Tutorial",
-    provider: "GeeksforGeeks",
-    level: "Beginner",
-    url: "https://www.geeksforgeeks.org/computer-network-tutorials/",
-    description: "Understand networking concepts and protocols.",
+    description: "Learn version control, commits and GitHub workflows.",
   },
   {
     skill: "problem solving",
@@ -93,17 +102,226 @@ const courseCatalog: Course[] = [
     provider: "HackerRank",
     level: "Beginner",
     url: "https://www.hackerrank.com/domains/algorithms",
-    description: "Practice programming problems and logical thinking.",
+    description: "Practice coding challenges and logical problem solving.",
   },
   {
-    skill: "java",
-    title: "Java Tutorial",
+    skill: "mathematics and statistics",
+    title: "Statistics and Probability",
+    provider: "Khan Academy",
+    level: "Beginner",
+    url: "https://www.khanacademy.org/math/statistics-probability",
+    description: "Build foundations in statistics and probability.",
+  },
+  {
+    skill: "linear algebra",
+    title: "Essence of Linear Algebra",
+    provider: "3Blue1Brown",
+    level: "Beginner",
+    url: "https://www.3blue1brown.com/topics/linear-algebra",
+    description: "Understand vectors, matrices and linear transformations.",
+  },
+  {
+    skill: "machine learning",
+    title: "Machine Learning Crash Course",
+    provider: "Google",
+    level: "Beginner",
+    url: "https://developers.google.com/machine-learning/crash-course",
+    description: "Learn ML concepts, models and practical exercises.",
+  },
+  {
+    skill: "deep learning",
+    title: "Deep Learning Course",
+    provider: "fast.ai",
+    level: "Intermediate",
+    url: "https://course.fast.ai/",
+    description: "Explore neural networks and practical deep learning.",
+  },
+  {
+    skill: "sql",
+    title: "SQL Tutorial",
     provider: "W3Schools",
     level: "Beginner",
-    url: "https://www.w3schools.com/java/",
-    description: "Strengthen Java fundamentals with examples.",
+    url: "https://www.w3schools.com/sql/",
+    description: "Practice SQL queries and relational database concepts.",
+  },
+  {
+    skill: "data analysis",
+    title: "Data Analytics Tutorials",
+    provider: "Kaggle",
+    level: "Beginner",
+    url: "https://www.kaggle.com/learn",
+    description: "Practice data analysis with hands-on learning exercises.",
+  },
+  {
+    skill: "natural language processing",
+    title: "NLP Course",
+    provider: "Hugging Face",
+    level: "Intermediate",
+    url: "https://huggingface.co/learn/nlp-course",
+    description: "Learn NLP, transformers and language models.",
+  },
+  {
+    skill: "statistics",
+    title: "Statistics and Probability",
+    provider: "Khan Academy",
+    level: "Beginner",
+    url: "https://www.khanacademy.org/math/statistics-probability",
+    description: "Learn descriptive statistics and statistical reasoning.",
+  },
+  {
+    skill: "probability",
+    title: "Probability",
+    provider: "Khan Academy",
+    level: "Beginner",
+    url: "https://www.khanacademy.org/math/statistics-probability",
+    description: "Understand probability, distributions and applications.",
+  },
+  {
+    skill: "pandas",
+    title: "Pandas Getting Started",
+    provider: "Pandas",
+    level: "Beginner",
+    url: "https://pandas.pydata.org/docs/getting_started/",
+    description: "Learn data manipulation and analysis using Pandas.",
+  },
+  {
+    skill: "numpy",
+    title: "NumPy Quickstart",
+    provider: "NumPy",
+    level: "Beginner",
+    url: "https://numpy.org/doc/stable/user/quickstart.html",
+    description: "Learn arrays, numerical operations and scientific computing.",
+  },
+  {
+    skill: "data visualization",
+    title: "Data Visualization",
+    provider: "Kaggle",
+    level: "Beginner",
+    url: "https://www.kaggle.com/learn/data-visualization",
+    description: "Learn to create charts and communicate data insights.",
+  },
+  {
+    skill: "power bi",
+    title: "Power BI Learning",
+    provider: "Microsoft Learn",
+    level: "Beginner",
+    url: "https://learn.microsoft.com/en-us/training/powerplatform/power-bi",
+    description: "Learn dashboards, reports and business intelligence.",
+  },
+  {
+    skill: "html",
+    title: "HTML Tutorial",
+    provider: "W3Schools",
+    level: "Beginner",
+    url: "https://www.w3schools.com/html/",
+    description: "Learn webpage structure and HTML elements.",
+  },
+  {
+    skill: "css",
+    title: "CSS Tutorial",
+    provider: "W3Schools",
+    level: "Beginner",
+    url: "https://www.w3schools.com/css/",
+    description: "Learn styling, layouts, responsive design and animations.",
+  },
+  {
+    skill: "javascript",
+    title: "JavaScript Guide",
+    provider: "MDN",
+    level: "Beginner",
+    url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide",
+    description: "Learn JavaScript fundamentals and browser programming.",
+  },
+  {
+    skill: "typescript",
+    title: "TypeScript Handbook",
+    provider: "TypeScript",
+    level: "Beginner",
+    url: "https://www.typescriptlang.org/docs/handbook/intro.html",
+    description: "Learn types, interfaces and TypeScript fundamentals.",
+  },
+  {
+    skill: "react",
+    title: "React Learn",
+    provider: "React",
+    level: "Beginner",
+    url: "https://react.dev/learn",
+    description: "Learn components, props, state and React hooks.",
+  },
+  {
+    skill: "next.js",
+    title: "Next.js Learn",
+    provider: "Next.js",
+    level: "Beginner",
+    url: "https://nextjs.org/learn",
+    description: "Build full-stack applications using Next.js.",
+  },
+  {
+    skill: "node.js",
+    title: "Node.js Learn",
+    provider: "Node.js",
+    level: "Beginner",
+    url: "https://nodejs.org/en/learn",
+    description: "Learn server-side JavaScript and backend development.",
+  },
+  {
+    skill: "rest apis",
+    title: "REST API Guide",
+    provider: "MDN",
+    level: "Beginner",
+    url: "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides",
+    description: "Understand HTTP requests, responses and web APIs.",
+  },
+  {
+    skill: "linux",
+    title: "Linux Journey",
+    provider: "Linux Journey",
+    level: "Beginner",
+    url: "https://linuxjourney.com/",
+    description: "Learn Linux commands, filesystems and administration.",
+  },
+  {
+    skill: "aws",
+    title: "AWS Cloud Practitioner",
+    provider: "AWS",
+    level: "Beginner",
+    url: "https://skillbuilder.aws/",
+    description: "Explore cloud computing and AWS services.",
+  },
+  {
+    skill: "docker",
+    title: "Docker Get Started",
+    provider: "Docker",
+    level: "Beginner",
+    url: "https://docs.docker.com/get-started/",
+    description: "Learn containers, images and Docker workflows.",
+  },
+  {
+    skill: "kubernetes",
+    title: "Kubernetes Basics",
+    provider: "Kubernetes",
+    level: "Intermediate",
+    url: "https://kubernetes.io/docs/tutorials/kubernetes-basics/",
+    description: "Learn container orchestration and deployments.",
+  },
+  {
+    skill: "ci/cd",
+    title: "GitHub Actions",
+    provider: "GitHub",
+    level: "Beginner",
+    url: "https://docs.github.com/en/actions",
+    description: "Learn automated testing, workflows and deployment.",
+  },
+  {
+    skill: "cloud security",
+    title: "AWS Security Learning",
+    provider: "AWS",
+    level: "Beginner",
+    url: "https://docs.aws.amazon.com/security/",
+    description: "Understand cloud security fundamentals and best practices.",
   },
 ];
+
 
 function normalize(value: string) {
   const aliases: Record<string, string> = {
@@ -177,6 +395,7 @@ export default function CourseRecommendations({
   }, []);
 
   
+
 async function toggleComplete(skill: string) {
   const supabase = createClient();
   const key = normalize(skill);
@@ -185,59 +404,56 @@ async function toggleComplete(skill: string) {
   setSavingSkill(key);
   setError("");
 
-  const { data: authData, error: authError } =
-    await supabase.auth.getUser();
+  try {
+    const { data: authData, error: authError } =
+      await supabase.auth.getUser();
 
-  if (authError || !authData.user) {
-    setError("Please log in again to save your progress.");
-    setSavingSkill(null);
-    return;
-  }
+    if (authError || !authData.user) {
+      throw new Error("Please log in again to save your progress.");
+    }
 
-  const { data: savedData, error: saveError } = await supabase
-    .from("skill_learning_progress")
-    .upsert(
-      {
-        user_id: authData.user.id,
-        skill: key,
-        is_completed: !wasCompleted,
-        updated_at: new Date().toISOString(),
-      },
-      { onConflict: "user_id,skill" }
-    )
-    .select();
+    const { error: saveError } = await supabase
+      .from("skill_learning_progress")
+      .upsert(
+        {
+          user_id: authData.user.id,
+          skill: key,
+          is_completed: !wasCompleted,
+          updated_at: new Date().toISOString(),
+        },
+        { onConflict: "user_id,skill" }
+      );
 
-  if (saveError) {
-    console.error("SAVE FAILED:", saveError);
-    setError(`Save failed: ${saveError.message}`);
-    setSavingSkill(null);
-    return;
-  }
+    if (saveError) {
+      throw saveError;
+    }
 
-  console.log("SAVE SUCCESS:", savedData);
-
-  setCompleted((previous) =>
-    wasCompleted
-      ? previous.filter((item) => item !== key)
-      : [...previous, key]
-  );
-
-  setSavingSkill(null);
     setCompleted((previous) =>
       wasCompleted
         ? previous.filter((item) => item !== key)
         : [...previous, key]
     );
+  } catch (error) {
+    console.error("LEARNING PROGRESS ERROR:", error);
 
+    setError(
+      error instanceof Error
+        ? error.message
+        : "Unable to save your progress. Please try again."
+    );
+  } finally {
     setSavingSkill(null);
   }
+}
 
-  const recommendations = missingSkills.map((skill) => ({
-    skill,
-    course: courseCatalog.find(
-      (item) => normalize(item.skill) === normalize(skill)
-    ),
-  }));
+
+  
+ const recommendations = missingSkills.map((skill) => ({
+  skill,
+  course: courseCatalog.find(
+    (item) => normalize(item.skill) === normalize(skill)
+  ),
+}));
 
   const completedCount = recommendations.filter(({ skill }) =>
     completed.includes(normalize(skill))
